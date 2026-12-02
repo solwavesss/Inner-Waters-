@@ -8,7 +8,7 @@
 <meta name="description" content="An immersive 4-day retreat at Naum, a private jungle cenote in Tulum, Mexico.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..500,100&family=Inter+Tight:wght@300;400;500&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Inter+Tight:wght@300;400;500&family=Jost:wght@300;400;500&display=swap">
 <!--
   HOW TO EDIT THIS PAGE
   - All text is plain HTML below. Search for the words you want to change and edit them.
@@ -283,20 +283,20 @@ footer .fine { grid-column: 1 / -1; border-top: 1px solid rgba(207,202,191,.2); 
 @media (max-width: 700px) { footer .wrap { grid-template-columns: 1fr 1fr; } footer .wrap > div:first-child { grid-column: 1 / -1; } }
 
 /* ===== Casa Momo restyle (Dec 2026) =====
-   Headlines: Fraunces, soft and upright (close match to Casa Momo's EL PACRE display serif).
+   Headlines: Gloock (closest free match to Casa Momo's EL PACRE display serif).
    Body, buttons, nav: Inter Tight (close match to Casa Momo's Lay Grotesk).
    Small uppercase labels like "Naum · Tulum, Mexico": Jost, unchanged.
    No italics anywhere. */
-:root { --display: "Fraunces", Georgia, "Times New Roman", serif; --body: "Inter Tight", "Helvetica Neue", Arial, sans-serif; --label: "Jost", "Futura", "Avenir Next", sans-serif; }
+:root { --display: "Gloock", Georgia, "Times New Roman", serif; --body: "Inter Tight", "Helvetica Neue", Arial, sans-serif; --label: "Jost", "Futura", "Avenir Next", sans-serif; }
 * { font-style: normal !important; }
-h1, h2, h3, .wordmark { font-variation-settings: "SOFT" 100, "WONK" 0; font-weight: 350; letter-spacing: -.015em; }
+h1, h2, h3, .wordmark { font-weight: 400 !important; letter-spacing: 0; }
 body { letter-spacing: -.005em; }
 .eyebrow, .tier, .terms-line, .room-sub, .sub, .vision-sign, .receive dt, footer h4, .fine, .todo b, .back, .reserve-close { font-family: var(--label); }
 .wordmark { font-size: 24px; letter-spacing: .06em; text-transform: uppercase; }
 .btn { font-family: var(--body); font-weight: 400; letter-spacing: 0; text-transform: none; font-size: 18px; padding: 13px 22px; border-radius: 4px; }
 
 .nav { font-family: var(--body); letter-spacing: 0; text-transform: none; font-size: 17px; gap: 6px 24px; }
-.hero h1 { font-size: clamp(56px, 10vw, 136px); line-height: .98; letter-spacing: -.02em; max-width: 11ch; }
+.hero h1 { font-size: clamp(56px, 10vw, 136px); line-height: 1; letter-spacing: 0 !important; max-width: 11ch; }
 .hero .dates { font-family: var(--body); font-weight: 300; font-size: clamp(26px, 3vw, 38px); letter-spacing: -.01em; }
 .hero .sub { font-family: var(--body); font-weight: 300; font-size: clamp(20px, 2vw, 24px); max-width: 34ch; }
 .band h2 { font-family: var(--body); font-weight: 300; font-size: clamp(34px, 5vw, 66px); line-height: 1.08; letter-spacing: -.03em; }
@@ -305,7 +305,7 @@ body { letter-spacing: -.005em; }
 .statement { font-family: var(--body); letter-spacing: -.02em; }
 .why li span { font-family: var(--display); font-variation-settings: "SOFT" 100; font-size: 24px; }
 .opt-name, .eb-deadline { font-family: var(--display); font-variation-settings: "SOFT" 100; }
-.highlights strong { font-variation-settings: "SOFT" 100; font-weight: 350; }
+.highlights strong { font-weight: 400; }
 .prices b { font-family: var(--body); font-weight: 400; font-size: 26px; letter-spacing: -.01em; }
 .exp-grid h3 { font-size: 28px; }
 .closing h2 { font-size: clamp(46px, 7vw, 96px); letter-spacing: -.02em; }
