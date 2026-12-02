@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Reserve My Spot · Inner Waters</title>
 <meta name="description" content="Reserve your spot at the Inner Waters Retreat at Naum, Tulum.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..500,100&family=Inter+Tight:wght@300;400;500&family=Jost:wght@300;400;500&display=swap">
 <!-- RESERVE MY SPOT PAGE. Every "Reserve My Spot" and "Book a Call" button on the main page opens this page.
      Keep it in the same folder as index.html. -->
 <style>
@@ -63,6 +63,24 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
 @media (max-width: 900px) { .rooms { grid-template-columns: 1fr; } .terms { grid-template-columns: 1fr 1fr; } .terms div:nth-child(3) { padding-left: 0; border-left: 0; } .terms div:nth-child(n+3) { border-top: 1px solid var(--line); } }
 @media (max-width: 640px) { .options { grid-template-columns: 1fr; } }
 @media (max-width: 460px) { .terms { grid-template-columns: 1fr; } .terms div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); } }
+
+/* ===== Casa Momo restyle (Dec 2026) =====
+   Headlines: Fraunces, soft and upright (close match to Casa Momo's EL PACRE display serif).
+   Body, buttons, nav: Inter Tight (close match to Casa Momo's Lay Grotesk).
+   Small uppercase labels like "Naum · Tulum, Mexico": Jost, unchanged.
+   No italics anywhere. */
+:root { --display: "Fraunces", Georgia, "Times New Roman", serif; --body: "Inter Tight", "Helvetica Neue", Arial, sans-serif; --label: "Jost", "Futura", "Avenir Next", sans-serif; }
+* { font-style: normal !important; }
+h1, h2, h3, .wordmark { font-variation-settings: "SOFT" 100, "WONK" 0; font-weight: 350; letter-spacing: -.015em; }
+body { letter-spacing: -.005em; }
+.eyebrow, .tier, .terms-line, .room-sub, .sub, .vision-sign, .receive dt, footer h4, .fine, .todo b, .back, .reserve-close { font-family: var(--label); }
+.wordmark { font-size: 24px; letter-spacing: .06em; text-transform: uppercase; }
+.btn { font-family: var(--body); font-weight: 400; letter-spacing: 0; text-transform: none; font-size: 18px; padding: 13px 22px; border-radius: 4px; }
+
+.ebd { font-family: var(--display); font-variation-settings: "SOFT" 100; }
+.phone, .terms b { font-family: var(--body); font-weight: 400; letter-spacing: -.01em; }
+.prices b { font-family: var(--body); font-weight: 400; font-size: 26px; letter-spacing: -.01em; }
+.opt, .room, .pay { border-radius: 20px; overflow: hidden; }
 </style>
 </head>
 <body>
