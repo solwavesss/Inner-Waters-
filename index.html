@@ -290,7 +290,6 @@ em, i { font-style: normal; }
 #pricing .eb-deadline { font-size: 28px; }
 #pricing .terms-line { font-size: 19px; }
 #pricing .narrow { max-width: 960px; }
-#naum .narrow .h2 { font-size: clamp(24px, 2.5vw, 32px); max-width: none; text-wrap: balance; }
 /* Soft shadow halo on hero title (David, 2026-12-17) */
 .hero h1,.hero .dates{text-shadow:0 0 18px rgba(20,12,6,.7),0 0 46px rgba(20,12,6,.6),0 2px 4px rgba(20,12,6,.35)}
 /* 4 Days section: full-bleed cave photo with text over it, like the hero and cenote band */
@@ -301,8 +300,15 @@ em, i { font-style: normal; }
 .band-retreat .intro, .band-retreat .lede { color: var(--mist); text-shadow: 0 1px 12px rgba(20,12,6,.6); }
 @media (max-width: 760px) { .band-retreat .photo::before { background: linear-gradient(0deg, rgba(18,11,5,.75), rgba(18,11,5,.6)); } }
 body { overflow-x: clip; }
-.wide-bleed { width: 100vw; max-width: 100vw; margin-left: calc(50% - 50vw); aspect-ratio: 3 / 1; min-height: 0; background-position: center 28%; }
-@media (max-width: 760px) { .wide-bleed { aspect-ratio: 4 / 3; background-position: 30% center; } }
+/* Naum: full harp photo with heading and text on it */
+.band-naum { min-height: 0; aspect-ratio: 3 / 2; align-items: flex-end; }
+.band-naum .photo { background-position: center; }
+.band-naum .photo::before { background: linear-gradient(0deg, rgba(18,11,5,.82) 0%, rgba(18,11,5,.55) 30%, rgba(18,11,5,0) 60%); }
+.band-naum .inner { padding-block: 64px 56px; }
+.band-naum .text { max-width: 860px; margin: 0 auto; text-align: center; align-items: center; }
+.band-naum h2 { font-size: clamp(28px, 3vw, 40px); text-shadow: 0 0 18px rgba(20,12,6,.7), 0 0 46px rgba(20,12,6,.6); }
+.band-naum .lede { color: var(--mist); text-shadow: 0 1px 12px rgba(20,12,6,.7); }
+@media (max-width: 760px) { .band-naum { aspect-ratio: auto; min-height: 88vh; } .band-naum .photo { background-position: 30% center; } .band-naum .photo::before { background: linear-gradient(0deg, rgba(18,11,5,.85) 0%, rgba(18,11,5,.6) 45%, rgba(18,11,5,.15) 80%); } }
 </style>
 </head>
 <body>
@@ -384,13 +390,18 @@ body { overflow-x: clip; }
 </section>
 
 <!-- ============ WHY NAUM ============ -->
-<section class="section" id="naum">
-  <div class="wrap stack" style="gap:48px">
-    <div class="stack center narrow">
+<section class="band band-naum" id="naum">
+  <div class="photo" data-label="sound-healing"></div>
+  <div class="inner wrap">
+    <div class="text">
       <h2 class="h2">Naum: A one of a kind setting where time slows down.</h2>
       <p class="lede">Luxury and comfort in the jungle. Naum&rsquo;s private cenote and candlelit cave belong only to the guests staying on the property. Swim in the clear water and rest along its edge.</p>
     </div>
-    <div class="photo wide-bleed" data-label="sound-healing"></div>
+  </div>
+</section>
+
+<section class="section naum-more">
+  <div class="wrap stack" style="gap:48px">
     <ul class="why">
       <li><span>Your home</span>Aesthetic and comfortable accommodations and common spaces.</li>
       <li><span>The container</span>A beautiful container that includes a beautiful cenote, firepits, a yoga shala, and a rooftop terrace overlook to see the whole jungle from above.</li>
