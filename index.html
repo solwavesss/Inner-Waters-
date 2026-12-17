@@ -309,6 +309,9 @@ body { overflow-x: clip; }
 .band-naum .text { max-width: 900px; margin: 0 auto; text-align: center; align-items: center; }
 .band-naum h2 { font-size: clamp(34px, 4.4vw, 56px); text-wrap: balance; text-shadow: 0 0 18px rgba(20,12,6,.7), 0 0 46px rgba(20,12,6,.6); }
 @media (max-width: 760px) { .band-naum .photo { background-position: 30% center; } }
+/* desktop: show the whole photo so the title always lands just below the middle woman's chin */
+@media (min-width: 761px) { .band-naum { min-height: 0; aspect-ratio: 2400 / 1597; } .band-naum .photo { background-position: center; } .band-naum .inner { padding-block: 28.6% 0; } .band-naum h2 { font-size: 3.4vw; } }
+@media (max-width: 760px) { .band-naum .dbr { display: none; } }
 .naum-more .narrow .h2 { max-width: none; }
 </style>
 </head>
@@ -395,7 +398,7 @@ body { overflow-x: clip; }
   <div class="photo" data-label="sound-healing"></div>
   <div class="inner wrap">
     <div class="text">
-      <h2 class="h2">A one of a kind setting where time slows down.</h2>
+      <h2 class="h2">A one of a kind setting <br class="dbr">where time slows down.</h2>
     </div>
   </div>
 </section>
