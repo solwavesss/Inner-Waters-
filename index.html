@@ -301,7 +301,15 @@ em, i { font-style: normal; }
 .band-retreat .intro, .band-retreat .lede { color: var(--mist); text-shadow: 0 1px 12px rgba(20,12,6,.6); }
 @media (max-width: 760px) { .band-retreat .photo::before { background: linear-gradient(0deg, rgba(18,11,5,.75), rgba(18,11,5,.6)); } }
 body { overflow-x: clip; }
-#naum .narrow .h2 { font-size: clamp(24px, 2.5vw, 32px); max-width: none; text-wrap: balance; }
+/* Naum: harp photo band with the title on it, then "Comfort in Raw Nature" */
+.band-naum { align-items: flex-end; }
+.band-naum .photo { background-position: center 20%; }
+.band-naum .photo::before { background: linear-gradient(0deg, rgba(18,11,5,.8) 0%, rgba(18,11,5,.45) 35%, rgba(18,11,5,0) 65%); }
+.band-naum .inner { padding-block: 96px 72px; }
+.band-naum .text { max-width: 900px; margin: 0 auto; text-align: center; align-items: center; }
+.band-naum h2 { font-size: clamp(34px, 4.4vw, 56px); text-wrap: balance; text-shadow: 0 0 18px rgba(20,12,6,.7), 0 0 46px rgba(20,12,6,.6); }
+@media (max-width: 760px) { .band-naum .photo { background-position: 30% center; } }
+.naum-more .narrow .h2 { max-width: none; }
 </style>
 </head>
 <body>
@@ -383,11 +391,20 @@ body { overflow-x: clip; }
 </section>
 
 <!-- ============ WHY NAUM ============ -->
-<section class="section" id="naum">
+<section class="band band-naum" id="naum">
+  <div class="photo" data-label="sound-healing"></div>
+  <div class="inner wrap">
+    <div class="text">
+      <h2 class="h2">A one of a kind setting where time slows down.</h2>
+    </div>
+  </div>
+</section>
+
+<section class="section naum-more">
   <div class="wrap stack" style="gap:48px">
     <div class="stack center narrow">
-      <h2 class="h2">Naum: A one of a kind setting where time slows down.</h2>
-      <p class="lede">Luxury and comfort in the jungle. Naum&rsquo;s private cenote and candlelit cave belong only to the guests staying on the property. Swim in the clear water and rest along its edge.</p>
+      <h2 class="h2">Comfort in Raw Nature</h2>
+      <p class="lede">Naum&rsquo;s private cenote and candlelit cave belong only to the guests staying on the property. Swim in the clear water and rest along its edge.</p>
     </div>
     <ul class="why">
       <li><span>Your home</span>Aesthetic and comfortable accommodations and common spaces.</li>
