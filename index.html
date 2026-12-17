@@ -293,6 +293,13 @@ em, i { font-style: normal; }
 #naum .narrow .h2 { font-size: clamp(24px, 2.5vw, 32px); max-width: none; text-wrap: balance; }
 /* Soft shadow halo on hero title (David, 2026-12-17) */
 .hero h1,.hero .dates{text-shadow:0 0 18px rgba(20,12,6,.7),0 0 46px rgba(20,12,6,.6),0 2px 4px rgba(20,12,6,.35)}
+/* 4 Days section: full-bleed cave photo with text over it, like the hero and cenote band */
+.band-retreat .photo { background-position: center 40%; }
+.band-retreat .photo::before { background: linear-gradient(90deg, rgba(18,11,5,.8) 0%, rgba(18,11,5,.55) 45%, rgba(18,11,5,.1) 85%), linear-gradient(0deg, rgba(18,11,5,.35), rgba(18,11,5,0) 40%); }
+.band-retreat .text { max-width: 680px; }
+.band-retreat h2 { font-size: clamp(34px, 4.4vw, 56px); text-shadow: 0 0 18px rgba(20,12,6,.6), 0 0 46px rgba(20,12,6,.5); }
+.band-retreat .intro, .band-retreat .lede { color: var(--mist); text-shadow: 0 1px 12px rgba(20,12,6,.6); }
+@media (max-width: 760px) { .band-retreat .photo::before { background: linear-gradient(0deg, rgba(18,11,5,.75), rgba(18,11,5,.6)); } }
 </style>
 </head>
 <body>
@@ -362,14 +369,14 @@ em, i { font-style: normal; }
 </section>
 
 <!-- ============ THE RETREAT ============ -->
-<section class="section alt" id="retreat">
-  <div class="wrap split">
-    <div class="stack">
+<section class="band band-retreat" id="retreat">
+  <div class="photo" data-label="empty-cave"></div>
+  <div class="inner wrap">
+    <div class="text">
       <h2 class="h2">4 Days Immersed in Peace, Movement &amp; the Awe of Nature</h2>
       <p class="intro">Let go of daily patterns, overload, and burnout to enter into the heart of the jungle, with experienced facilitators and a community supporting your journey to stillness, peace, and bliss. The experience is a portal to integrate your new self in full presence.</p>
       <p class="lede">Amongst peace, presence, and nature, you will be guided to explore your inner world and discover the deepest parts of yourself.</p>
     </div>
-    <div class="photo" data-label="sound-healing" style="background-position:35% center"></div>
   </div>
 </section>
 
@@ -666,6 +673,7 @@ em, i { font-style: normal; }
 .photo[data-label="cenote-band"] { background-image: url(images/cenote-band.webp); }
 .photo[data-label="cenote-5"].in { background-image: url(images/cenote-5.webp); }
 .photo[data-label="sound-healing"].in { background-image: url(images/sound-healing.webp); }
+.photo[data-label="empty-cave"].in { background-image: url(images/empty-cave.webp); }
 .photo[data-label="home"].in { background-image: url(images/home.webp); }
 .photo[data-label="cenote-swim"].in { background-image: url(images/cenote-swim.webp); }
 .photo[data-label="food"].in { background-image: url(images/food.webp); }
@@ -690,6 +698,7 @@ em, i { font-style: normal; }
   .photo[data-label="cenote-band"] { background-image: url(images/cenote-band-m.webp); }
   .photo[data-label="cenote-5"].in { background-image: url(images/cenote-5-m.webp); }
   .photo[data-label="sound-healing"].in { background-image: url(images/sound-healing-m.webp); }
+  .photo[data-label="empty-cave"].in { background-image: url(images/empty-cave-m.webp); }
   .photo[data-label="home"].in { background-image: url(images/home-m.webp); }
   .photo[data-label="cenote-swim"].in { background-image: url(images/cenote-swim-m.webp); }
   .photo[data-label="food"].in { background-image: url(images/food-m.webp); }
@@ -705,7 +714,7 @@ em, i { font-style: normal; }
   .photo[data-label="facilitator-david"].in { background-image: url(images/facilitator-david-m.webp); }
 }
 </style>
-<script>(function(){var L=["fire-pit", "sound-bath", "cenote-2", "hug", "resting", "bonfire", "hero", "cenote-band", "cenote-5", "sound-healing", "home", "cenote-swim", "food", "dinner", "living", "room-private", "room-shared", "room-cabin", "temazcal", "cenote-3", "sound-bowls", "facilitator-valentina", "facilitator-david"];var els=document.querySelectorAll(".photo");els.forEach(function(el){if(el.querySelector("img")||L.indexOf(el.getAttribute("data-label"))>-1)el.classList.add("filled")});if(!("IntersectionObserver" in window)){els.forEach(function(el){el.classList.add("in")});return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"900px 0px"});els.forEach(function(el){io.observe(el)});})();</script>
-<noscript><style>.photo[data-label="fire-pit"]{background-image:url(images/fire-pit.webp)}.photo[data-label="sound-bath"]{background-image:url(images/sound-bath.webp)}.photo[data-label="cenote-2"]{background-image:url(images/cenote-2.webp)}.photo[data-label="hug"]{background-image:url(images/hug.webp)}.photo[data-label="resting"]{background-image:url(images/resting.webp)}.photo[data-label="bonfire"]{background-image:url(images/bonfire.webp)}.photo[data-label="cenote-5"]{background-image:url(images/cenote-5.webp)}.photo[data-label="sound-healing"]{background-image:url(images/sound-healing.webp)}.photo[data-label="home"]{background-image:url(images/home.webp)}.photo[data-label="cenote-swim"]{background-image:url(images/cenote-swim.webp)}.photo[data-label="food"]{background-image:url(images/food.webp)}.photo[data-label="dinner"]{background-image:url(images/dinner.webp)}.photo[data-label="living"]{background-image:url(images/living.webp)}.photo[data-label="room-private"]{background-image:url(images/room-private.webp)}.photo[data-label="room-shared"]{background-image:url(images/room-shared.webp)}.photo[data-label="room-cabin"]{background-image:url(images/room-cabin.webp)}.photo[data-label="temazcal"]{background-image:url(images/temazcal.webp)}.photo[data-label="cenote-3"]{background-image:url(images/cenote-3.webp)}.photo[data-label="sound-bowls"]{background-image:url(images/sound-bowls.webp)}.photo[data-label="facilitator-valentina"]{background-image:url(images/facilitator-valentina.webp)}.photo[data-label="facilitator-david"]{background-image:url(images/facilitator-david.webp)}</style></noscript>
+<script>(function(){var L=["fire-pit", "sound-bath", "cenote-2", "hug", "resting", "bonfire", "hero", "cenote-band", "cenote-5", "sound-healing", "empty-cave", "home", "cenote-swim", "food", "dinner", "living", "room-private", "room-shared", "room-cabin", "temazcal", "cenote-3", "sound-bowls", "facilitator-valentina", "facilitator-david"];var els=document.querySelectorAll(".photo");els.forEach(function(el){if(el.querySelector("img")||L.indexOf(el.getAttribute("data-label"))>-1)el.classList.add("filled")});if(!("IntersectionObserver" in window)){els.forEach(function(el){el.classList.add("in")});return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"900px 0px"});els.forEach(function(el){io.observe(el)});})();</script>
+<noscript><style>.photo[data-label="empty-cave"]{background-image:url(images/empty-cave.webp)}.photo[data-label="fire-pit"]{background-image:url(images/fire-pit.webp)}.photo[data-label="sound-bath"]{background-image:url(images/sound-bath.webp)}.photo[data-label="cenote-2"]{background-image:url(images/cenote-2.webp)}.photo[data-label="hug"]{background-image:url(images/hug.webp)}.photo[data-label="resting"]{background-image:url(images/resting.webp)}.photo[data-label="bonfire"]{background-image:url(images/bonfire.webp)}.photo[data-label="cenote-5"]{background-image:url(images/cenote-5.webp)}.photo[data-label="sound-healing"]{background-image:url(images/sound-healing.webp)}.photo[data-label="home"]{background-image:url(images/home.webp)}.photo[data-label="cenote-swim"]{background-image:url(images/cenote-swim.webp)}.photo[data-label="food"]{background-image:url(images/food.webp)}.photo[data-label="dinner"]{background-image:url(images/dinner.webp)}.photo[data-label="living"]{background-image:url(images/living.webp)}.photo[data-label="room-private"]{background-image:url(images/room-private.webp)}.photo[data-label="room-shared"]{background-image:url(images/room-shared.webp)}.photo[data-label="room-cabin"]{background-image:url(images/room-cabin.webp)}.photo[data-label="temazcal"]{background-image:url(images/temazcal.webp)}.photo[data-label="cenote-3"]{background-image:url(images/cenote-3.webp)}.photo[data-label="sound-bowls"]{background-image:url(images/sound-bowls.webp)}.photo[data-label="facilitator-valentina"]{background-image:url(images/facilitator-valentina.webp)}.photo[data-label="facilitator-david"]{background-image:url(images/facilitator-david.webp)}</style></noscript>
 </body>
 </html>
